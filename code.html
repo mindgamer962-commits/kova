@@ -248,23 +248,25 @@
 <!-- END: MainHeader -->
 <main class="pt-24">
 <!-- BEGIN: HeroSection -->
-<section id="hero" class="relative h-[85vh] flex items-center overflow-hidden bg-kova-cream bg-neutral-200/50" style="background: radial-gradient(circle at 65% 35%, rgb(248, 243, 236) 0%, rgb(242, 231, 217) 45%, rgb(231, 211, 191) 100%);">
+<section id="hero" class="relative min-h-[90vh] md:h-[85vh] flex items-center overflow-hidden bg-kova-cream bg-neutral-200/50 py-12 md:py-0" style="background: radial-gradient(circle at 65% 35%, rgb(248, 243, 236) 0%, rgb(242, 231, 217) 45%, rgb(231, 211, 191) 100%);">
   <!-- Content Container -->
-  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 w-full grid grid-cols-1 md:grid-cols-2">
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 w-full grid grid-cols-1 md:grid-cols-2 items-center gap-12 pt-16 md:pt-0">
     <div class="max-w-lg relative z-10 reveal-on-scroll revealed">
       <p class="text-[10px] tracking-[0.4em] uppercase font-bold text-kova-brown-dark/50 mb-6">Kova / Warm Moments Daily ✦</p>
-      <h1 class="text-5xl md:text-6xl heading-serif leading-[1.1] mb-8">Handcrafted,<br><span class="italic-serif">emotional</span><br>desserts.</h1>
-      <p class="text-kova-brown-mid text-lg mb-10 max-w-sm leading-relaxed">
+      <h1 class="text-4xl sm:text-5xl md:text-6xl heading-serif leading-[1.1] mb-8">Handcrafted,<br><span class="italic-serif">emotional</span><br>desserts.</h1>
+      <p class="text-kova-brown-mid text-base sm:text-lg mb-10 max-w-sm leading-relaxed">
         Crafted with pure couverture chocolate, honest ingredients and a whole lot of love.
       </p>
       <a class="inline-flex items-center gap-4 bg-kova-brown-dark text-white px-8 py-4 rounded-full text-xs font-bold tracking-widest uppercase hover:bg-kova-brown-accent transition-all group focus:outline-none" href="#collection">
         EXPLORE OUR STORY <span class="group-hover:translate-x-1 transition-transform">→</span>
       </a>
     </div>
-  </div>
-  <div class="absolute inset-0 z-0 flex items-center justify-end pr-16 lg:px-12 lg:justify-end">
-    <div id="hero-parallax-container" class="w-full aspect-square relative max-w-7xl lg:scale-110 transition-transform duration-700 ease-out">
-      <img id="hero-cake-image" alt="KOVA Tiramisu Tub - Handcrafted emotional desserts" class="w-full h-full object-contain drop-shadow-2xl transition-transform duration-300 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhRjBa6D_xfatBivXde1xctghoPZdWClhb38f6kSC0UgopUHWNdQEbVSE1bRaGhxzqvg7cAAo6B1COQYMAi_-RegUTQmkrFAdP4wZBZgATtIUYvaGM5RpmaUJelzF5qHAwlIql5zgDSPJNIQMVNovplAryhzs8GIcOBbfgI0ktPEw-2_hgHcwo6unyMjVr-N3FOzSYo-Aq4NKHi0j1g2HfO-lPYTDSMtpaQSXO5aPUfrYiRa5VVXqJiwllwcnZF_ED-kdP54BteAvcA6k">
+    
+    <!-- Image Column (Centered on mobile, expanded and right-aligned on desktop) -->
+    <div class="relative z-0 flex items-center justify-center md:justify-end w-full py-8 md:py-0">
+      <div id="hero-parallax-container" class="w-full max-w-[440px] md:max-w-none md:w-[135%] md:-mr-[20%] aspect-square relative mx-auto md:mr-0 transition-transform duration-700 ease-out">
+        <img id="hero-cake-image" alt="KOVA Tiramisu Tub - Handcrafted emotional desserts" class="w-full h-full object-contain drop-shadow-2xl transition-transform duration-300 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhRjBa6D_xfatBivXde1xctghoPZdWClhb38f6kSC0UgopUHWNdQEbVSE1bRaGhxzqvg7cAAo6B1COQYMAi_-RegUTQmkrFAdP4wZBZgATtIUYvaGM5RpmaUJelzF5qHAwlIql5zgDSPJNIQMVNovplAryhzs8GIcOBbfgI0ktPEw-2_hgHcwo6unyMjVr-N3FOzSYo-Aq4NKHi0j1g2HfO-lPYTDSMtpaQSXO5aPUfrYiRa5VVXqJiwllwcnZF_ED-kdP54BteAvcA6k">
+      </div>
     </div>
   </div>
 </section>
@@ -318,14 +320,14 @@
       <div class="relative z-0 rounded-sm overflow-hidden aspect-[4/3]">
         <img alt="Chef crafting premium cake meticulously" class="w-full h-full object-cover transform hover:scale-[1.03] transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDUSEA63_HMFznt1LHQTKPlyn-dAAghOQhY_h7b00EAxoUfQTLtHkMCDo9-qM_F3hL6GnBNnxQ7GuKAqZYig_MHgVhwrZoj2gM092oVsN7b7mT2j-ueN6xEqAPawGQr2SXnEzP2K1-8bMQtRw0wrSwSaEwbkd2gtQqLpURjdukgWCQS1nCTLw75FdFR4xME_k2-bMm3OmytuZenfUFPc-QZtr12O2pyqH8FbKvM3yoidxpR8kdHazRHk1DKSDSEYAXtog" loading="lazy">
       </div>
-      <!-- Polaroid Overlays (Simulated with absolute positioning and styling) -->
-      <div class="absolute -bottom-12 left-0 flex gap-4 z-10">
-        <div class="bg-white p-2 shadow-xl rotate-[-3deg] w-40 hover:rotate-0 hover:scale-105 transition-all duration-300">
+      <!-- Polaroid Overlays (Responsive layout, stacking nicely on mobile) -->
+      <div class="absolute -bottom-16 sm:-bottom-12 left-2 sm:left-0 flex gap-3 sm:gap-4 z-10 scale-90 sm:scale-100 origin-left">
+        <div class="bg-white p-2 shadow-xl rotate-[-3deg] w-32 sm:w-40 hover:rotate-0 hover:scale-105 transition-all duration-300">
           <div class="aspect-square overflow-hidden mb-2">
             <img alt="Dessert detail Close Up" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFCL3aT60_C_q0-Ajw73PMriVB5-EXfHpAWAwNcRYRJGCDupuitwjkYq5jCDG56PrmHtOINVOk5lacC528I82uG7px_0f5GnTjVGHonAb9YFaX_wpipTNd8N2fRanTRWTtte7uTE4Ko7r0oiHQJk5tgpXlOwVIyLL0CiNHAgBxbRKAD_wWOsPnvzPhhfz2LT02BZKUfxB_s2MHimko2lTJCzFQnRHGWJYEk4eKN8Eg6Yj5oNPiJBMf2fsJtZpsnZk1QmV1KMi_aPoams4" loading="lazy">
           </div>
         </div>
-        <div class="bg-white p-2 shadow-xl rotate-[2deg] w-40 mt-8 hover:rotate-0 hover:scale-105 transition-all duration-300">
+        <div class="bg-white p-2 shadow-xl rotate-[2deg] w-32 sm:w-40 mt-6 sm:mt-8 hover:rotate-0 hover:scale-105 transition-all duration-300">
           <div class="aspect-square overflow-hidden mb-2">
             <img alt="Ingredient detail Close Up" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUoLu_atv_1Wiuv9A2XHJox4oScpeQ99BnwOmy9S12ruV2F98NVNWqb0pShNmHAqe9vh1vd6bhsFj169XhzmF95W_KYL2QI-TJbtYphxPlIfNUt_TQHRWcggeXab60t6aRNFh5roPgOxuI9lSHf2uo84XRKga0cW0xApC_5kWX3EsG1eHR4Rc9Y5LM-E-k8y2rMqDF0VyJwJO_eqMOsSNYMWlA5tLuZDmyVhqh6hO97m3DlnzIaDyzCkP2B9oVO0Ctit-iifihe8KjAWE" loading="lazy">
           </div>
